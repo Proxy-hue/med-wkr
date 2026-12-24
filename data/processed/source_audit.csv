@@ -1,0 +1,4 @@
+file,rows,date_min,date_max,date_nulls,exact_duplicate_rows,duplicate_call_numbers,diagnosis_non_null,diagnosis_unique,icd_codes_detected
+calls_2020.xlsx,44321,2020-01-01,2020-12-31,0,0,11,43465,764,0
+calls_2021.xlsx,82152,2021-01-01,2021-12-31,0,0,182,80506,896,0
+calls_2022.xlsx,37498,2022-01-01,2022-05-24,0,0,241,36157,712,0

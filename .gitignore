@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env/
+.pytest_cache/
+.streamlit/
+data/*.xlsx
+data/DataLists/
+data/*.xls
+data/processed/*.xlsx

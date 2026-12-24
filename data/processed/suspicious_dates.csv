@@ -1,0 +1,47 @@
+date,calls,reason,rolling_mean_7,iqr_bounds
+2020-01-01,12,Large deviation from same-weekday mean,7.25,-31.00 - 401.00
+2020-01-02,7,Large deviation from same-weekday mean,7.8,-31.00 - 401.00
+2020-01-03,8,Large deviation from same-weekday mean,7.5,-31.00 - 401.00
+2020-01-04,2,Large deviation from same-weekday mean,7.57,-31.00 - 401.00
+2020-01-05,10,Large deviation from same-weekday mean,6.43,-31.00 - 401.00
+2020-01-06,6,Large deviation from same-weekday mean,6.29,-31.00 - 401.00
+2020-01-07,8,Large deviation from same-weekday mean,5.43,-31.00 - 401.00
+2020-01-08,4,Large deviation from same-weekday mean,7.0,-31.00 - 401.00
+2020-01-09,6,Large deviation from same-weekday mean,6.71,-31.00 - 401.00
+2020-01-10,2,Large deviation from same-weekday mean,7.0,-31.00 - 401.00
+2020-01-11,13,Large deviation from same-weekday mean,7.14,-31.00 - 401.00
+2020-01-12,8,Large deviation from same-weekday mean,8.57,-31.00 - 401.00
+2020-01-13,8,Large deviation from same-weekday mean,10.86,-31.00 - 401.00
+2020-01-14,9,Large deviation from same-weekday mean,15.43,-31.00 - 401.00
+2020-01-15,14,Large deviation from same-weekday mean,20.71,-31.00 - 401.00
+2020-03-21,36,Large deviation from same-weekday mean,104.71,-31.00 - 401.00
+2021-10-16,368,Large deviation from same-weekday mean,336.14,-31.00 - 401.00
+2021-10-18,393,Large deviation from same-weekday mean,327.0,-31.00 - 401.00
+2021-10-22,372,Large deviation from same-weekday mean,323.71,-31.00 - 401.00
+2021-11-05,369,Large deviation from same-weekday mean,313.29,-31.00 - 401.00
+2021-12-11,404,IQR outlier; Large deviation from same-weekday mean,317.14,-31.00 - 401.00
+2021-12-15,348,Large deviation from same-weekday mean,330.86,-31.00 - 401.00
+2021-12-19,437,IQR outlier; Large deviation from same-weekday mean,329.57,-31.00 - 401.00
+2021-12-26,449,IQR outlier; Large deviation from same-weekday mean,341.14,-31.00 - 401.00
+2021-12-27,387,Large deviation from same-weekday mean,341.86,-31.00 - 401.00
+2022-01-04,412,IQR outlier; Large deviation from same-weekday mean,345.14,-31.00 - 401.00
+2022-01-23,416,IQR outlier; Large deviation from same-weekday mean,375.86,-31.00 - 401.00
+2022-01-24,477,IQR outlier; Large deviation from same-weekday mean,383.57,-31.00 - 401.00
+2022-01-25,360,Large deviation from same-weekday mean,398.0,-31.00 - 401.00
+2022-01-26,437,IQR outlier; Large deviation from same-weekday mean,410.71,-31.00 - 401.00
+2022-01-27,360,Large deviation from same-weekday mean,410.43,-31.00 - 401.00
+2022-01-28,384,Large deviation from same-weekday mean,345.57,-31.00 - 401.00
+2022-01-29,441,IQR outlier; Large deviation from same-weekday mean,366.57,-31.00 - 401.00
+2022-01-30,414,IQR outlier; Large deviation from immediate neighbours; Large deviation from same-weekday mean,357.86,-31.00 - 401.00
+2022-01-31,23,Large deviation from centered 7-day mean; Large deviation from immediate neighbours; Large deviation from same-weekday mean,362.29,-31.00 - 401.00
+2022-02-01,507,IQR outlier; Large deviation from immediate neighbours; Large deviation from same-weekday mean,359.43,-31.00 - 401.00
+2022-02-02,376,Large deviation from same-weekday mean,360.57,-31.00 - 401.00
+2022-02-03,391,Large deviation from same-weekday mean,362.0,-31.00 - 401.00
+2022-02-04,364,Large deviation from same-weekday mean,411.71,-31.00 - 401.00
+2022-02-05,449,IQR outlier; Large deviation from same-weekday mean,391.86,-31.00 - 401.00
+2022-02-06,424,IQR outlier; Large deviation from same-weekday mean,390.71,-31.00 - 401.00
+2022-02-07,371,Large deviation from same-weekday mean,383.71,-31.00 - 401.00
+2022-02-08,368,Large deviation from same-weekday mean,381.29,-31.00 - 401.00
+2022-02-09,368,Large deviation from same-weekday mean,369.43,-31.00 - 401.00
+2022-02-11,347,Large deviation from same-weekday mean,354.86,-31.00 - 401.00
+2022-02-13,400,Large deviation from same-weekday mean,342.14,-31.00 - 401.00
